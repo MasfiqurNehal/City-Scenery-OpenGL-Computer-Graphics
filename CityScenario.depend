@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1776750061 source:e:\spring-2026\project\computer-graphics\city-scenario\cityscenario\main.cpp
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+
